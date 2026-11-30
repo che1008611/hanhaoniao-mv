@@ -1,11 +1,15 @@
 // Generate src/lyrics.ts from the VERIFIED cue table (real sung/read timings), not estimates.
-// Source: D:\数据opencode\projects\hanhaoniao\src_from_user\hanhaoniao-pixel\src\cues.js
+// Usage: node tools/mklyrics.mjs <path-to-cues.js>   (src/lyrics.ts is already committed)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const SRC = 'D:/数据opencode/projects/hanhaoniao/src_from_user/hanhaoniao-pixel/src/cues.js';
+const SRC = process.argv[2];
+if (!SRC) {
+  console.error('usage: node tools/mklyrics.mjs <path-to-cues.js>');
+  process.exit(1);
+}
 
 let t = fs.readFileSync(SRC, 'utf8');
 t = t.replace(/^export const LEAD[^\n]*\n/, '').replace(/^export const CUES\s*=\s*/, '').replace(/;\s*$/, '');
