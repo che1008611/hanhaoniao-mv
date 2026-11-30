@@ -1,5 +1,7 @@
 # 《寒号鸟》霓虹像素 MV
 
+<img src="examples/readme-preview.webp" alt="喜鹊飞行动画帧" width="100%">
+
 Remotion 工程：16:9、1920×1080、30fps、约 186 秒的霓虹像素音乐 MV。叙事双线：A 线喜鹊做窝（青绿），B 线寒号鸟冻死（品红）。
 
 ## 运行
