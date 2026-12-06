@@ -39,6 +39,9 @@ npx remotion render HanhaoniaoMV out/mv.mp4
 - 逻辑坐标 480×270，×4 输出。
 - 硬切与动作爆点尽量落在小节线或拍线。
 
+## 📥 成片下载
+
+成片已发布到 [Release v1.0.0](https://github.com/che1008611/hanhaoniao-mv/releases/tag/v1.0.0)。
 ## 许可证
 
 代码与文档采用 MIT License，见 `LICENSE`。音乐、角色素材按各自来源授权。
