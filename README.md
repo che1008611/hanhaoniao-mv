@@ -1,6 +1,10 @@
 # 《寒号鸟》霓虹像素 MV
 
-<img src="examples/readme-preview.webp" alt="喜鹊飞行动画帧" width="100%">
+<p align="center">
+  <img src="screenshots/01-frame.jpg" width="32%" alt="霓虹像素 MV 帧 1">
+  <img src="screenshots/02-frame.jpg" width="32%" alt="霓虹像素 MV 帧 2">
+  <img src="screenshots/03-frame.jpg" width="32%" alt="霓虹像素 MV 帧 3">
+</p>
 
 Remotion 工程：16:9、1920×1080、30fps、约 186 秒的霓虹像素音乐 MV。叙事双线：A 线喜鹊做窝（青绿），B 线寒号鸟冻死（品红）。
 
@@ -35,6 +39,9 @@ npx remotion render HanhaoniaoMV out/mv.mp4
 - 逻辑坐标 480×270，×4 输出。
 - 硬切与动作爆点尽量落在小节线或拍线。
 
+## 📥 成片下载
+
+成片已发布到 [Release v1.0.0](https://github.com/che1008611/hanhaoniao-mv/releases/tag/v1.0.0)。
 ## 许可证
 
 代码与文档采用 MIT License，见 `LICENSE`。音乐、角色素材按各自来源授权。
